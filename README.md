@@ -36,157 +36,200 @@ The implementation must be performed in MATLAB without relying on specialized el
 
 ## Solution
 
-
-
-
 ### 1. Maxwell's Equations in Free Space
 
 In a source-free region of free space, Maxwell's equations are given by:
 
 **Gauss's law for electricity:**
 
-% [ \nabla \cdot \mathbf{E} = 0 ]
+$$
+\nabla \cdot \mathbf{E} = 0
+$$
 
 **Gauss's law for magnetism:**
 
-% [ \nabla \cdot \mathbf{B} = 0 ]
+$$
+\nabla \cdot \mathbf{B} = 0
+$$
 
 **Faraday's law of electromagnetic induction:**
 
-% [ \nabla \times \mathbf{E}
-% = -\frac{\partial \mathbf{B}}{\partial t} ]
+$$
+\nabla \times \mathbf{E}
+= -\frac{\partial \mathbf{B}}{\partial t}
+$$
 
 **Ampère-Maxwell law:**
 
-% [ \nabla \times \mathbf{H}
-% = \frac{\partial \mathbf{D}}{\partial t} ]
+$$
+\nabla \times \mathbf{H}
+= \frac{\partial \mathbf{D}}{\partial t}
+$$
 
 For free space,
 
-% [ \mathbf{D} = \varepsilon_0 \mathbf{E} ]
+$$
+\mathbf{D} = \varepsilon_0 \mathbf{E}
+$$
 
-% [ \mathbf{B} = \mu_0 \mathbf{H} ]
+$$
+\mathbf{B} = \mu_0 \mathbf{H}
+$$
 
 Therefore, the curl equations become:
 
-% [ \nabla \times \mathbf{E}
-% = -\mu_0 \frac{\partial \mathbf{H}}{\partial t} ]
+$$
+\nabla \times \mathbf{E}
+= -\mu_0 \frac{\partial \mathbf{H}}{\partial t}
+$$
 
-% [ \nabla \times \mathbf{H}
-% = \varepsilon_0 \frac{\partial \mathbf{E}}{\partial t} ]
+$$
+\nabla \times \mathbf{H}
+= \varepsilon_0 \frac{\partial \mathbf{E}}{\partial t}
+$$
 
 ### 2. Electromagnetic Wave Equation
 
 Taking the curl of Faraday's law,
 
-% [ \nabla \times (\nabla \times \mathbf{E})
-% = -\mu_0 \frac{\partial}{\partial t}
-% (\nabla \times \mathbf{H}) ]
+$$
+\nabla \times (\nabla \times \mathbf{E})
+= -\mu_0 \frac{\partial}{\partial t}
+(\nabla \times \mathbf{H})
+$$
 
 Using the vector identity,
 
-% [ \nabla \times (\nabla \times \mathbf{E})
-% = \nabla(\nabla \cdot \mathbf{E})
-% - \nabla^2 \mathbf{E} ]
+$$
+\nabla \times (\nabla \times \mathbf{E})
+= \nabla(\nabla \cdot \mathbf{E})
+- \nabla^2 \mathbf{E}
+$$
 
 and applying Gauss's law,
 
-% [ \nabla \cdot \mathbf{E} = 0 ]
+$$
+\nabla \cdot \mathbf{E} = 0
+$$
 
 we obtain:
 
-% [ -\nabla^2 \mathbf{E}
-% = -\mu_0 \varepsilon_0
-% \frac{\partial^2 \mathbf{E}}{\partial t^2} ]
+$$
+-\nabla^2 \mathbf{E}
+= -\mu_0 \varepsilon_0
+\frac{\partial^2 \mathbf{E}}{\partial t^2}
+$$
 
 Thus, the electric-field wave equation is:
 
-% [ \boxed{
-% \nabla^2 \mathbf{E}
-% - \mu_0 \varepsilon_0
-% \frac{\partial^2 \mathbf{E}}{\partial t^2}
-% = 0
-% } ]
+$$
+\boxed{
+\nabla^2 \mathbf{E}
+- \mu_0 \varepsilon_0
+\frac{\partial^2 \mathbf{E}}{\partial t^2}
+= 0
+}
+$$
 
 Similarly, the magnetic field satisfies:
 
-% [ \boxed{
-% \nabla^2 \mathbf{H}
-% - \mu_0 \varepsilon_0
-% \frac{\partial^2 \mathbf{H}}{\partial t^2}
-% = 0
-% } ]
+$$
+\boxed{
+\nabla^2 \mathbf{H}
+- \mu_0 \varepsilon_0
+\frac{\partial^2 \mathbf{H}}{\partial t^2}
+= 0
+}
+$$
 
 The electromagnetic wave propagation velocity is:
 
-% [ \boxed{
-% c_0 = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}
-% } ]
+$$
+\boxed{
+c_0 = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}
+}
+$$
 
 ### 3. Plane Wave Representation
 
-For a plane wave propagating in the positive \(x\)-direction, the electric and magnetic fields are polarized along the \(y\)- and \(z\)-directions, respectively.
+For a plane wave propagating in the positive $x$-direction, the electric and magnetic fields are polarized along the $y$- and $z$-directions, respectively.
 
 The electric field is expressed as:
 
-% [ \boxed{
-% \mathbf{E}(x,t)
-% = \hat{\mathbf{y}} E_0
-% \cos(kx-\omega t)
-% } ]
+$$
+\boxed{
+\mathbf{E}(x,t)
+= \hat{\mathbf{y}} E_0
+\cos(kx-\omega t)
+}
+$$
 
 The magnetic field is:
 
-% [ \boxed{
-% \mathbf{H}(x,t)
-% = \hat{\mathbf{z}} H_0
-% \cos(kx-\omega t)
-% } ]
+$$
+\boxed{
+\mathbf{H}(x,t)
+= \hat{\mathbf{z}} H_0
+\cos(kx-\omega t)
+}
+$$
 
 where
 
-% [ k = \frac{2\pi}{\lambda_0} ]
+$$
+k = \frac{2\pi}{\lambda_0}
+$$
 
 is the wave number, and
 
-% [ \omega = 2\pi f_0 ]
+$$
+\omega = 2\pi f_0
+$$
 
 is the angular frequency.
 
 The free-space dispersion relation is:
 
-% [ \boxed{\omega = c_0 k} ]
+$$
+\boxed{\omega = c_0 k}
+$$
 
 Consequently,
 
-% [ \boxed{f_0 = \frac{c_0}{\lambda_0}} ]
+$$
+\boxed{f_0 = \frac{c_0}{\lambda_0}}
+$$
 
 ### 4. Electric and Magnetic Field Relationship
 
 For a plane electromagnetic wave in free space, the electric and magnetic field amplitudes are related through the intrinsic impedance of free space:
 
-% [ \boxed{
-% \eta_0 = \sqrt{\frac{\mu_0}{\varepsilon_0}}
-% } ]
+$$
+\boxed{
+\eta_0 = \sqrt{\frac{\mu_0}{\varepsilon_0}}
+}
+$$
 
 Therefore,
 
-% [ \boxed{
-% H_0 = \frac{E_0}{\eta_0}
-% } ]
+$$
+\boxed{
+H_0 = \frac{E_0}{\eta_0}
+}
+$$
 
 The electric field, magnetic field, and propagation direction are mutually perpendicular.
 
 Their orientations satisfy:
 
-% [ \boxed{
-% \mathbf{E} \times \mathbf{H}
-% \parallel +\hat{\mathbf{x}}
-% } ]
+$$
+\boxed{
+\mathbf{E} \times \mathbf{H}
+\parallel +\hat{\mathbf{x}}
+}
+$$
 
 Both fields oscillate in phase in free space.
-
-
 
 ### 5. Numerical Implementation
 
