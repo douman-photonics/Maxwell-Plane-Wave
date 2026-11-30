@@ -98,12 +98,15 @@ $$
 (\nabla \times \mathbf{H})
 $$
 
+
 Using the vector identity,
 
 $$
 \nabla \times (\nabla \times \mathbf{E})
-= \nabla(\nabla \cdot \mathbf{E})
-- \nabla^2 \mathbf{E}
+=
+\nabla(\nabla \cdot \mathbf{E})
+-
+\nabla^2 \mathbf{E}
 $$
 
 and applying Gauss's law,
@@ -116,7 +119,8 @@ we obtain:
 
 $$
 -\nabla^2 \mathbf{E}
-= -\mu_0 \varepsilon_0
+=
+-\mu_0 \varepsilon_0
 \frac{\partial^2 \mathbf{E}}{\partial t^2}
 $$
 
@@ -125,7 +129,8 @@ Thus, the electric-field wave equation is:
 $$
 \boxed{
 \nabla^2 \mathbf{E}
-- \mu_0 \varepsilon_0
+-
+\mu_0 \varepsilon_0
 \frac{\partial^2 \mathbf{E}}{\partial t^2}
 = 0
 }
@@ -136,17 +141,10 @@ Similarly, the magnetic field satisfies:
 $$
 \boxed{
 \nabla^2 \mathbf{H}
-- \mu_0 \varepsilon_0
+-
+\mu_0 \varepsilon_0
 \frac{\partial^2 \mathbf{H}}{\partial t^2}
 = 0
-}
-$$
-
-The electromagnetic wave propagation velocity is:
-
-$$
-\boxed{
-c_0 = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}
 }
 $$
 
