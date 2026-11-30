@@ -224,50 +224,52 @@ $$
 
 Both fields oscillate in phase in free space.
 
-### 5. Numerical Implementation
+
+### 5. Simulation Parameters
 
 The MATLAB simulation uses the following physical constants:
 
-| Parameter | Symbol | Value |
+| **Parameter** | **Symbol** | **Value** |
 |---|---|---|
-| Speed of light | \(c_0\) | \(2.99792458\times10^8\) m/s |
-| Vacuum permeability | \(\mu_0\) | \(4\pi\times10^{-7}\) H/m |
-| Vacuum permittivity | \(\varepsilon_0\) | \(1/(\mu_0c_0^2)\) F/m |
-| Free-space impedance | \(\eta_0\) | Approximately \(376.73~\Omega\) |
+| Speed of light | $c_0$ | $2.99792458\times10^8$ m/s |
+| Vacuum permeability | $\mu_0$ | $4\pi\times10^{-7}$ H/m |
+| Vacuum permittivity | $\varepsilon_0$ | $1/(\mu_0c_0^2)$ F/m |
+| Free-space impedance | $\eta_0$ | Approximately $376.73\ \Omega$ |
 
-The wavelength is set to
+The wavelength is set to:
 
-\[
-\lambda_0=1\times10^{-6}\ \text{m}
-\]
+$$
+\lambda_0 = 1\times10^{-6}\ \text{m}
+$$
 
-and the electric-field amplitude is
+The electric-field amplitude is:
 
-\[
-E_0=1\ \text{V/m}
-\]
+$$
+E_0 = 1\ \text{V/m}
+$$
 
-The corresponding frequency is
+The corresponding frequency is calculated as:
 
-\[
-f_0=\frac{c_0}{\lambda_0}
+$$
+f_0 = \frac{c_0}{\lambda_0}
 \approx 299.7925\ \text{THz}
-\]
+$$
 
-The magnetic-field amplitude is
+The magnetic-field amplitude is obtained from the free-space impedance:
 
-\[
-H_0=\frac{1}{376.73}
+$$
+H_0 = \frac{E_0}{\eta_0}
 \approx 2.6544\times10^{-3}\ \text{A/m}
-\]
+$$
 
 The spatial domain covers five wavelengths:
 
-\[
+$$
 0\leq x\leq 5\lambda_0
-\]
+$$
 
-The fields are evaluated at different time instants to demonstrate their propagation.
+The fields are evaluated at different time instants to demonstrate electromagnetic wave propagation in free space.
+
 
 ### 6. Simulation Results
 
