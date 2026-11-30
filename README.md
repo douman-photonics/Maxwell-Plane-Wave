@@ -281,17 +281,20 @@ The first figure presents the spatial distributions of the electric and magnetic
 
 #### 6.2 Normalized Field Comparison
 
-The electric and magnetic fields are normalized by their respective amplitudes.
 
-\[
-\frac{E_y}{E_0}
-=
-\frac{H_z}{H_0}
-=
+The electric and magnetic fields are normalized by their respective amplitudes:
+
+$$
+\frac{E_y(x,t)}{E_0} =
 \cos(kx-\omega t)
-\]
+$$
 
-This comparison demonstrates that the two fields have identical normalized spatial profiles and oscillate in phase.
+$$
+\frac{H_z(x,t)}{H_0} =
+\cos(kx-\omega t)
+$$
+
+This comparison demonstrates that the two fields have identical normalized spatial profiles and oscillate in phase in free space.
 
 ![Normalized Field Comparison](Results/02_Field_Comparison.png)
 
