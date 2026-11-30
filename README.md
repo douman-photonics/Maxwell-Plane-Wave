@@ -44,7 +44,7 @@ In a source-free region of free space, Maxwell's equations are given by:
 **Gauss's law for electricity:**
 
 % \[
-% \nabla \cdot \mathbf{E} = 0
+\nabla \cdot \mathbf{E} = 0
 % \]
 
 **Gauss's law for magnetism:**
