@@ -356,3 +356,11 @@ Maxwell-Plane-Wave/
 
 - MATLAB
 - No
+
+## Author
+
+**Douman**  
+PhD Student in Photonics  
+University of Tabriz
+
+**Research Interests:** Photonic Crystals, Nonlinear Optics, Excitonic Physics, and Scientific Computing.
