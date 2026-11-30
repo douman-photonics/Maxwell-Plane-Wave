@@ -23,8 +23,8 @@ Your simulation must satisfy the following requirements:
 
 **Simulation parameters:**
 
-- Wavelength: \(\lambda_0 = 1~\mu\text{m}\)
-- Electric-field amplitude: \(E_0 = 1~\text{V/m}\)
+- Wavelength: $\lambda_0 = 1\,\mu\text{m}$
+- Electric-field amplitude: $E_0 = 1\,\text{V/m}$
 - Propagation direction: \(+x\)
 - Electric-field polarization: \(y\)-direction
 - Magnetic-field polarization: \(z\)-direction
@@ -39,6 +39,13 @@ The implementation must be performed in MATLAB without relying on specialized el
 ### 1. Maxwell's Equations in Free Space
 
 In a source-free region of free space, Maxwell's equations are given by
+
+**Gauss's law for electricity:**
+
+
+### 1. Maxwell's Equations in Free Space
+
+In a source-free region of free space, Maxwell's equations are given by:
 
 **Gauss's law for electricity:**
 
@@ -78,7 +85,7 @@ For free space,
 \mathbf{B}=\mu_0\mathbf{H}
 \]
 
-Therefore, the curl equations become
+Therefore, the curl equations become:
 
 \[
 \nabla\times\mathbf{E}
@@ -119,7 +126,7 @@ and applying Gauss's law,
 \nabla\cdot\mathbf{E}=0
 \]
 
-we obtain
+we obtain:
 
 \[
 -\nabla^2\mathbf{E}
@@ -128,7 +135,7 @@ we obtain
 \frac{\partial^2\mathbf{E}}{\partial t^2}
 \]
 
-Thus, the electromagnetic wave equation is
+Thus, the electric-field wave equation is:
 
 \[
 \boxed{
@@ -140,7 +147,7 @@ Thus, the electromagnetic wave equation is
 }
 \]
 
-Similarly, the magnetic field satisfies
+Similarly, the magnetic field satisfies:
 
 \[
 \boxed{
@@ -152,7 +159,7 @@ Similarly, the magnetic field satisfies
 }
 \]
 
-The propagation velocity is therefore
+The electromagnetic wave propagation velocity is:
 
 \[
 \boxed{
