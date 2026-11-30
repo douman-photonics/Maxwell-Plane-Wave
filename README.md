@@ -317,11 +317,13 @@ The simulation demonstrates the fundamental properties of a plane electromagneti
 - The wavelength remains constant during propagation.
 - The direction of energy propagation is determined by the Poynting vector:
 
-\[
+
+$$
 \boxed{
-\mathbf{S}=\mathbf{E}\times\mathbf{H}
+\mathbf{S} = \mathbf{E} \times \mathbf{H}
 }
-\]
+$$
+
 
 For the specified field orientations, the Poynting vector points in the positive \(x\)-direction.
 
