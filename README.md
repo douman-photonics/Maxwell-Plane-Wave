@@ -26,8 +26,8 @@ Your simulation must satisfy the following requirements:
 - Wavelength: \(\lambda_0 = 1~\mu\text{m}\)
 - Electric-field amplitude: \(E_0 = 1~\text{V/m}\)
 - Propagation direction: \(+x\)
-- Electric-field polarization: \(y\)
-- Magnetic-field polarization: \(z\)
+- Electric-field polarization: \(y\)-direction
+- Magnetic-field polarization: \(z\)-direction
 - Medium: Free space
 
 The implementation must be performed in MATLAB without relying on specialized electromagnetic simulation toolboxes.
