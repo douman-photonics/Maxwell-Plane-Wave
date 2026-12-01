@@ -363,7 +363,7 @@ Maxwell-Plane-Wave/
 PhD Student in Photonics  
 University of Tabriz
 
-**Research Interests:** Photonic Crystals, Nonlinear Optics, Excitonic Physics, and Scientific Computing.
+Research Interests: Photonic Crystals, Nonlinear Optics, Excitonic Physics, and Scientific Computing.
 
 **License**
 This project is intended for educational and scientific computing purposes.
