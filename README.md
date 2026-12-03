@@ -277,7 +277,9 @@ The fields are evaluated at different time instants to demonstrate electromagnet
 
 The first figure presents the spatial distributions of the electric and magnetic fields at the initial time.
 
-![Electric and Magnetic Fields](Results/01_Electromagnetic_Fields.png)
+<p align="center">
+  <img src="Results/01_Electromagnetic_Fields.png" width="400">
+</p>
 
 #### 6.2 Normalized Field Comparison
 
@@ -296,7 +298,10 @@ $$
 
 This comparison demonstrates that the two fields have identical normalized spatial profiles and oscillate in phase in free space.
 
-![Normalized Field Comparison](Results/02_Field_Comparison.png)
+
+<p align="center">
+  <img src="Results/02_Field_Comparison.png" width="400">
+</p>
 
 #### 6.3 Electromagnetic Wave Animation
 
@@ -304,7 +309,10 @@ The following animation illustrates the propagation of the electric and magnetic
 
 The wavelength is indicated by a moving marker on the electric-field plot.
 
-![Electromagnetic Wave Animation](Results/Maxwell_Wave_Animation.gif)
+
+<p align="center">
+  <img src="(Results/Maxwell_Wave_Animation.gif" width="400">
+</p>
 
 ### 7. Physical Interpretation
 
